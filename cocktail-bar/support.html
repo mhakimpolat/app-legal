@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cocktail Bar | Official Support</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  background: #101014;
+  color: #eeeeee;
+  margin: 0;
+  line-height: 1.8;
+}
+
+header {
+  text-align: center;
+  padding: 45px 20px;
+  background: #1d1d24;
+  border-bottom: 2px solid #c9a66b;
+}
+
+h1 {
+  color: #d9b77c;
+  font-size: 36px;
+  margin: 0;
+}
+
+h2, h3 {
+  color: #d9b77c;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 25px;
+}
+
+nav {
+  text-align: center;
+  padding: 20px;
+}
+
+button {
+  background: #24242c;
+  color: white;
+  padding: 12px 22px;
+  border: 1px solid #c9a66b;
+  border-radius: 8px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover, button.active {
+  background: #66502e;
+}
+
+a {
+  color: #d9b77c;
+  overflow-wrap: anywhere;
+}
+
+.panel {
+  background: #1d1d24;
+  padding: 24px;
+  border: 1px solid #383838;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.contact {
+  display: inline-block;
+  background: #d9b77c;
+  color: #101014;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #333;
+  color: #aaaaaa;
+}
+
+[hidden] {
+  display: none !important;
+}
+</style>
+
+<script>
+function setLanguage(lang) {
+  document.querySelectorAll("main section").forEach(
+    section => section.hidden = true
+  );
+
+  document.getElementById(lang).hidden = false;
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll("nav button").forEach(
+    button => button.classList.toggle(
+      "active", button.dataset.lang === lang
+    )
+  );
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<h1>Cocktail Bar</h1>
+<p>Drinks &amp; Recipes</p>
+<p>Official Support · Kullanıcı Desteği · Kundensupport</p>
+</header>
+
+<nav aria-label="Language">
+<button data-lang="en" class="active"
+onclick="setLanguage('en')">English</button>
+
+<button data-lang="tr"
+onclick="setLanguage('tr')">Türkçe</button>
+
+<button data-lang="de"
+onclick="setLanguage('de')">Deutsch</button>
+</nav>
+
+<main>
+
+<!-- ENGLISH -->
+
+<section id="en">
+
+<h2>Welcome to Cocktail Bar Support</h2>
+
+<p>Need help with Cocktail Bar: Drinks &amp; Recipes?
+Contact us for technical assistance, purchase questions,
+recipe suggestions or general feedback.</p>
+
+<div class="panel">
+<h2>Contact Us</h2>
+
+<p>Email: novafeelofficial@gmail.com</p>
+
+<a class="contact"
+href="mailto:novafeelofficial@gmail.com?subject=Cocktail%20Bar%20Support">
+Contact Support
+</a>
+
+<p>Please include your device model, iOS version,
+app version and a description of the issue.
+Do not send passwords or payment card details.</p>
+</div>
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="panel">
+<h3>How does Pro access work?</h3>
+<p>Pro access is offered as an optional one-time
+in-app purchase, without recurring subscription fees.</p>
+</div>
+
+<div class="panel">
+<h3>How can I restore my purchase?</h3>
+<p>Use the Restore Purchases option in the app
+and make sure you are signed in with the Apple Account
+used for the original purchase.</p>
+</div>
+
+<div class="panel">
+<h3>The app is not working correctly.</h3>
+<p>Update the app, restart your device and try again.
+If the problem continues, contact our support team.</p>
+</div>
+
+<div class="panel">
+<h3>How can I suggest a new cocktail?</h3>
+<p>Send your recipe suggestions to our support email.
+We welcome your feedback.</p>
+</div>
+
+<div class="panel">
+<h3>How can I request a refund?</h3>
+<p>Apple manages App Store payments and refund requests.</p>
+
+<a href="https://reportaproblem.apple.com/">
+Request assistance from Apple
+</a>
+</div>
+
+<h2>Privacy and Legal Information</h2>
+
+<p><a href="privacy.html">Privacy Policy</a></p>
+
+<p>This application is intended for adults aged 18
+and over who meet the applicable legal drinking age.</p>
+
+<p>Drink responsibly. Never drink and drive.</p>
+
+</section>
+
+<!-- TURKISH -->
+
+<section id="tr" hidden>
+
+<h2>Cocktail Bar Destek Merkezine Hoş Geldiniz</h2>
+
+<p>Teknik sorunlar, satın alma işlemleri,
+kokteyl önerileri ve diğer konularda
+bizimle iletişime geçebilirsiniz.</p>
+
+<div class="panel">
+<h2>İletişim</h2>
+
+<p>E-posta: novafeelofficial@gmail.com</p>
+
+<a class="contact"
+href="mailto:novafeelofficial@gmail.com?subject=Cocktail%20Bar%20Destek">
+Destek Talebi Gönder
+</a>
+
+<p>Lütfen cihaz modelinizi, iOS sürümünüzü,
+uygulama sürümünüzü ve yaşadığınız sorunu belirtiniz.
+Şifre veya ödeme kartı bilgilerinizi göndermeyiniz.</p>
+</div>
+
+<h2>Sıkça Sorulan Sorular</h2>
+
+<div class="panel">
+<h3>Pro erişimi nasıl çalışır?</h3>
+<p>Pro erişimi isteğe bağlı, tek seferlik
+uygulama içi satın alma yoluyla sunulur.
+Tekrarlanan abonelik ücreti bulunmaz.</p>
+</div>
+
+<div class="panel">
+<h3>Satın almamı nasıl geri yükleyebilirim?</h3>
+<p>Uygulamadaki Satın Almaları Geri Yükle
+seçeneğini kullanınız. Satın alma yaptığınız
+Apple hesabıyla giriş yaptığınızdan emin olunuz.</p>
+</div>
+
+<div class="panel">
+<h3>Uygulama düzgün çalışmıyor.</h3>
+<p>Uygulamayı güncelleyiniz ve cihazınızı
+yeniden başlatınız. Sorun devam ederse
+destek adresimiz üzerinden bize ulaşınız.</p>
+</div>
+
+<div class="panel">
+<h3>Yeni kokteyl önerisinde bulunabilir miyim?</h3>
+<p>Kokteyl tariflerinizi ve önerilerinizi
+destek e-posta adresimize gönderebilirsiniz.</p>
+</div>
+
+<div class="panel">
+<h3>Nasıl ücret iadesi talep edebilirim?</h3>
+<p>App Store ödemeleri ve ücret iadesi
+talepleri Apple tarafından yönetilmektedir.</p>
+
+<a href="https://reportaproblem.apple.com/">
+Apple üzerinden yardım al
+</a>
+</div>
+
+<h2>Gizlilik ve Yasal Bilgiler</h2>
+
+<p><a href="privacy.html">Gizlilik Politikası</a></p>
+
+<p>Bu uygulama 18 yaş ve üzerindeki,
+yasal alkol tüketim yaşını karşılayan
+yetişkinlere yöneliktir.</p>
+
+<p>Sorumlu tüketiniz. Alkollü araç kullanmayınız.</p>
+
+</section>
+
+<!-- GERMAN -->
+
+<section id="de" hidden>
+
+<h2>Willkommen beim Cocktail Bar Support</h2>
+
+<p>Bei technischen Problemen, Fragen zu Käufen,
+Rezeptvorschlägen oder allgemeinem Feedback
+können Sie uns kontaktieren.</p>
+
+<div class="panel">
+<h2>Kontakt</h2>
+
+<p>E-Mail: novafeelofficial@gmail.com</p>
+
+<a class="contact"
+href="mailto:novafeelofficial@gmail.com?subject=Cocktail%20Bar%20Support">
+Support kontaktieren
+</a>
+
+<p>Bitte geben Sie Ihr Gerätemodell,
+Ihre iOS-Version, die App-Version und eine
+Beschreibung des Problems an.
+Senden Sie keine Passwörter oder Kartendaten.</p>
+</div>
+
+<h2>Häufig gestellte Fragen</h2>
+
+<div class="panel">
+<h3>Wie funktioniert der Pro-Zugang?</h3>
+<p>Der Pro-Zugang wird als optionaler,
+einmaliger In-App-Kauf ohne wiederkehrende
+Abonnementgebühren angeboten.</p>
+</div>
+
+<div class="panel">
+<h3>Wie kann ich meinen Kauf wiederherstellen?</h3>
+<p>Verwenden Sie die Funktion zur Wiederherstellung
+von Käufen in der App und melden Sie sich
+mit dem ursprünglich verwendeten Apple Account an.</p>
+</div>
+
+<div class="panel">
+<h3>Die App funktioniert nicht richtig.</h3>
+<p>Aktualisieren Sie die App und starten Sie
+Ihr Gerät neu. Sollte das Problem weiterhin
+bestehen, kontaktieren Sie unseren Support.</p>
+</div>
+
+<div class="panel">
+<h3>Kann ich neue Cocktails vorschlagen?</h3>
+<p>Sie können Ihre Rezeptvorschläge und Ihr
+Feedback an unsere Support-E-Mail senden.</p>
+</div>
+
+<div class="panel">
+<h3>Wie kann ich eine Rückerstattung beantragen?</h3>
+<p>App Store-Zahlungen und Rückerstattungen
+werden von Apple verwaltet.</p>
+
+<a href="https://reportaproblem.apple.com/">
+Hilfe von Apple erhalten
+</a>
+</div>
+
+<h2>Datenschutz und rechtliche Informationen</h2>
+
+<p><a href="privacy.html">Datenschutzerklärung</a></p>
+
+<p>Diese App richtet sich an Erwachsene ab
+18 Jahren, die das gesetzliche Mindestalter
+für Alkoholkonsum erfüllen.</p>
+
+<p>Trinken Sie verantwortungsvoll.
+Fahren Sie niemals unter Alkoholeinfluss.</p>
+
+</section>
+
+</main>
+
+<footer>
+<p>Cocktail Bar: Drinks &amp; Recipes</p>
+<p>Developed by Mehmet Hakim Polat</p>
+<p>&copy; 2026 Mehmet Hakim Polat</p>
+<p>All rights reserved.</p>
+<p>Tüm hakları saklıdır.</p>
+<p>Alle Rechte vorbehalten.</p>
+
+<p>
+<a href="mailto:novafeelofficial@gmail.com">
+novafeelofficial@gmail.com
+</a>
+</p>
+</footer>
+
+</body>
+</html>
